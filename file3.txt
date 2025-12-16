@@ -1,0 +1,2 @@
+file 3  nanocomand used to open if file is already exit 
+if no ile exit then it serch and create the new file
